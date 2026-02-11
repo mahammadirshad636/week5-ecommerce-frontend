@@ -53,6 +53,3 @@ Manual validation included:
 - Filtering + sorting changes catalog results
 - Protected checkout redirects to sign-in
 - Autocomplete navigation to product detail
-
-## Screenshots
-Add screenshots of Home, Catalog, Cart, Checkout, and Wishlist pages here.
